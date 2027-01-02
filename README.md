@@ -1,3 +1,5 @@
+<img src="./assets/header.svg" width="100%" alt="PRASOON, with each letter drawn as one of the projects below.">
+
 # Hi, I'm Prasoon
 
 I build AI systems that keep working when things break, and I test whether claims about AI hold up. I'm studying computer science and AI at Manipal Institute of Technology, Bengaluru, class of 2028.
@@ -5,6 +7,16 @@ I build AI systems that keep working when things break, and I test whether claim
 [Things I build](#things-i-build) &nbsp;&nbsp; [Questions I test](#questions-i-test) &nbsp;&nbsp; [Contact](#contact)
 
 ## Things I build
+
+### Omnibus
+
+<a href="https://github.com/PrasoonKK/omnibus"><img src="./assets/omnibus.svg" width="100%" alt="Animation: a bus with four seats answers six people, one word each at every step. Ben finishes and gets off, so Eli takes the seat, then Fay. Nobody else has to stop."></a>
+
+An engine that runs a language model and answers many people at once, written from scratch in PyTorch. It works like a bus: when a short answer is done, the next person takes the seat.
+
+With 64 people on one GPU, half of them see their first word within 0.04 seconds. Hugging Face, answering in groups, takes 5.5 seconds. vLLM, a widely used engine built for speed, still writes about four times faster overall, and the README looks at why.
+
+**[Watch the video and read the code](https://github.com/PrasoonKK/omnibus)**. Built with Python, PyTorch and FastAPI.
 
 ### LLM Gateway
 
@@ -15,6 +27,14 @@ One address for your app, three AI providers behind it. In a load test with simu
 **[Cut the line yourself in the live demo](https://llm-gateway-u1en.onrender.com)** or [read the code](https://github.com/PrasoonKK/llm-gateway). The demo sleeps when nobody is using it, so the first visit can take a minute.
 
 Built with Python, FastAPI, Postgres, Redis and Docker.
+
+### Fitness tracker
+
+<a href="https://prasoonkk.github.io/fitness-tracker/"><img src="./assets/fitness-tracker.svg" width="100%" alt="Animation: each time a bench press set is ticked off, plates slide onto a barbell: 60, 80, then 100 kilograms, a new record."></a>
+
+A gym and calorie tracker for your phone that also works on a laptop. There is no account to create and no ads. Your data stays on your device, and you can sync it through your own Google Drive if you want.
+
+**[Open the app](https://prasoonkk.github.io/fitness-tracker/)** or [read the code](https://github.com/PrasoonKK/fitness-tracker). Built with TypeScript and React.
 
 ### Zero
 
